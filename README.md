@@ -1,9 +1,7 @@
 # smix-config
 
-Default configuration of [Smix](https://github.com/Smech-Experiments/smix), as three independent packages:
+**Moved.** Each package now has its own repository:
 
-- `smix-config-system`: networking, locale, sound
-- `smix-config-kde`: Plasma defaults (accent color, launcher icon, pinned apps, screen lock; the `smix-logo` icon is in smix-branding)
-- `smix-config-apps`: default applications, Firefox and the KDE applications from Nix
-
-AGPL-3.0-or-later.
+- [smix-config-system](https://github.com/Smech-Experiments/smix-config-system)
+- [smix-config-kde](https://github.com/Smech-Experiments/smix-config-kde)
+- [smix-config-apps](https://github.com/Smech-Experiments/smix-config-apps)
