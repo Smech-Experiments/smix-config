@@ -27,7 +27,8 @@ Architecture: all
 Depends:
  ${misc:Depends},
 Description: Smix defaults for Plasma
- Default settings of the Plasma desktop, such as the accent color.
+ Default settings of the Plasma desktop: the accent color and the icon of
+ the application launcher.
 
 
 Package: smix-config-apps
