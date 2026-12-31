@@ -1,0 +1,41 @@
+Source: smix-config
+Section: misc
+Priority: optional
+Maintainer: Smech <smech@smech.xyz>
+Build-Depends:
+ debhelper-compat (= 13),
+Standards-Version: 4.7.4
+Homepage: https://github.com/Smech-Experiments/smix
+Rules-Requires-Root: no
+
+Package: smix-config-system
+Architecture: all
+Depends:
+ ${misc:Depends},
+ network-manager,
+ pipewire,
+ pipewire-pulse,
+ systemd,
+ wireplumber,
+Description: Smix system configuration
+ Networking through NetworkManager, a UTF-8 locale when none is set, and
+ the sound services turned on.
+
+
+Package: smix-config-kde
+Architecture: all
+Depends:
+ ${misc:Depends},
+Description: Smix defaults for Plasma
+ Default settings of the Plasma desktop, such as the accent color.
+
+
+Package: smix-config-apps
+Architecture: all
+Depends:
+ ${misc:Depends},
+ smix,
+Description: Smix default applications
+ Sets the default applications, and installs Firefox and the KDE
+ applications from Nix on the first boot with a network.
+

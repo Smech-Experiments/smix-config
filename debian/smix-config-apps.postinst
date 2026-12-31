@@ -1,0 +1,4 @@
+#!/bin/sh
+set -e
+[ "$1" != configure ] || mkdir -p /var/lib/smix-config
+#DEBHELPER#

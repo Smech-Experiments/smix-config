@@ -1,0 +1,11 @@
+# SPDX-FileCopyrightText: 2026 Smech <smech@smech.xyz>
+# SPDX-License-Identifier: AGPL-3.0-or-later
+[Default Applications]
+x-scheme-handler/http=firefox.desktop
+x-scheme-handler/https=firefox.desktop
+text/html=firefox.desktop
+application/pdf=org.kde.okular.desktop
+image/png=org.kde.gwenview.desktop
+image/jpeg=org.kde.gwenview.desktop
+text/plain=org.kde.kate.desktop
+inode/directory=org.kde.dolphin.desktop

@@ -1,0 +1,46 @@
+# SPDX-FileCopyrightText: 2026 Smech <smech@smech.xyz>
+# SPDX-License-Identifier: AGPL-3.0-or-later
+name = "smix-apps"
+description = "Firefox and the KDE applications"
+attrs = [
+    "kdePackages.kmail",
+    "kdePackages.kontact",
+    "kdePackages.korganizer",
+    "kdePackages.kaddressbook",
+    "kdePackages.akregator",
+    "kdePackages.merkuro",
+    "kdePackages.kdenlive",
+    "kdePackages.dragon",
+    "kdePackages.marble",
+    "kdePackages.kalzium",
+    "kdePackages.kturtle",
+    "kdePackages.kgeography",
+    "kdePackages.ktouch",
+    "kdePackages.kmplot",
+    "kdePackages.kalgebra",
+    "kdePackages.kmahjongg",
+    "kdePackages.ksudoku",
+    "kdePackages.kbreakout",
+    "kdePackages.knetwalk",
+    "kdePackages.konversation",
+    "kdePackages.krdc",
+    "kdePackages.krfb",
+    "kdePackages.kdeconnect-kde",
+    "kdePackages.kdevelop",
+    "kdePackages.umbrello",
+    "kdePackages.kcachegrind",
+    "kdePackages.k3b",
+    "kdePackages.kwave",
+    "kdePackages.kcolorchooser",
+    "kdePackages.kruler",
+    "kdePackages.kbackup",
+    "kdePackages.ktimer",
+    "kdePackages.kalarm",
+    "kdePackages.kamera",
+    "haruna",
+    "krita",
+    "digikam",
+    "firefox",
+]
+needs = ["kde-apps"]
+hooks = ["env", "gpu", "dbus", "systemd", "polkit"]

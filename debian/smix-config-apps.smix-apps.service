@@ -1,0 +1,17 @@
+# SPDX-FileCopyrightText: 2026 Smech <smech@smech.xyz>
+# SPDX-License-Identifier: AGPL-3.0-or-later
+[Unit]
+Description=Install the Smix applications from Nix (first boot with a network)
+Wants=network-online.target
+After=network-online.target nix-daemon.service
+ConditionPathExists=!/var/lib/smix-config/apps-installed
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/smix --yes install smix-apps
+ExecStartPost=/usr/bin/touch /var/lib/smix-config/apps-installed
+Restart=on-failure
+RestartSec=300
+
+[Install]
+WantedBy=multi-user.target

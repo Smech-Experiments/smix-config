@@ -1,0 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Smech <smech@smech.xyz>
+# SPDX-License-Identifier: AGPL-3.0-or-later
+[General]
+# the gold of the Smix logo
+AccentColor=214,137,38

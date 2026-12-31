@@ -1,0 +1,9 @@
+#!/bin/sh
+set -e
+if [ "$1" = configure ]; then
+    [ -s /etc/default/locale ] || echo 'LANG=C.UTF-8' > /etc/default/locale
+    deb-systemd-helper disable systemd-networkd.service systemd-networkd.socket >/dev/null || true
+    deb-systemd-helper enable NetworkManager.service >/dev/null || true
+    deb-systemd-helper --user enable pipewire.socket pipewire-pulse.socket wireplumber.service >/dev/null || true
+fi
+#DEBHELPER#

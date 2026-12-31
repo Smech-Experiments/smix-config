@@ -1,0 +1,2 @@
+config/smix-apps.toml usr/share/smix/apps
+config/mimeapps.list etc/xdg
