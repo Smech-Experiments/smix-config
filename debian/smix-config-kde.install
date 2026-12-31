@@ -1,2 +1,3 @@
 config/kdeglobals etc/xdg
-config/smix-launcher.js usr/share/plasma/shells/org.kde.plasma.desktop/contents/updates
+config/smix-panel.js usr/share/plasma/shells/org.kde.plasma.desktop/contents/updates
+config/kscreenlockerrc etc/xdg

@@ -27,8 +27,8 @@ Architecture: all
 Depends:
  ${misc:Depends},
 Description: Smix defaults for Plasma
- Default settings of the Plasma desktop: the accent color and the icon of
- the application launcher.
+ Default settings of the Plasma desktop: the accent color, the launcher icon,
+ the applications pinned to the panel and the screen lock.
 
 
 Package: smix-config-apps
